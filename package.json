@@ -1,0 +1,9 @@
+{
+  "name": "student-portfolio-react",
+  "version": "1.0.0",
+  "description": "Responsive Student Portfolio Website built with React in a Teal & Charcoal theme.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
