@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mugilitha K — Resume</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --royal: #1e3a8a;
+      --sky: #3b82f6;
+      --body: #334155;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --bg: #f1f5f9;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.58;
+      color: var(--body);
+      background: var(--bg);
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .print-btn {
+      appearance: none;
+      border: 0;
+      border-radius: 8px;
+      padding: 0.6rem 1.15rem;
+      font: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--white);
+      background: var(--navy);
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: var(--royal);
+    }
+
+    .resume-page {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 2.75rem;
+      background: var(--white);
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    .resume-header {
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 1.1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .resume-header h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+
+    .headline {
+      margin: 0.25rem 0 0.65rem;
+      font-weight: 600;
+      color: var(--royal);
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact-row a {
+      color: var(--royal);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 1.35rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 0.65rem;
+      padding-bottom: 0.3rem;
+      font-size: 1.02rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy);
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin: 0 0 0.5rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.32rem;
+    }
+
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    .skills-table th,
+    .skills-table td {
+      text-align: left;
+      padding: 0.42rem 0.6rem;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    .skills-table th {
+      width: 190px;
+      color: var(--navy);
+    }
+
+    .item {
+      margin-bottom: 0.9rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+
+    .item-title {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .item-meta {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--royal);
+    }
+
+    .item-sub {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .signature {
+      margin-top: 0.75rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    @media (max-width: 640px) {
+      .resume-page {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .skills-table th {
+        width: auto;
+        display: block;
+        padding-bottom: 0.1rem;
+        border-bottom: 0;
+      }
+
+      .skills-table td {
+        display: block;
+        padding-top: 0;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        background: var(--white);
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .resume-page {
+        max-width: none;
+        padding: 0;
+        box-shadow: none;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="resume-page">
+    <header class="resume-header">
+      <h1>Mugilitha K</h1>
+      <p class="headline">Front-End Developer | Computer Science Undergraduate</p>
+      <div class="contact-row">
+        <span>Chennai, India</span>
+        <a href="tel:+919884744870">+91 9884744870</a>
+        <a href="mailto:mugilitha@gmail.com">mugilitha@gmail.com</a>
+        <a href="https://www.linkedin.com/in/Mugilitha-k-59ab4a31" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Enthusiastic Front-End Developer and Computer Science undergraduate with hands-on experience
+        building responsive, user-friendly web pages and interfaces using HTML, CSS, JavaScript,
+        Bootstrap, and React. Strong interest in UI/UX design and improving user experience, seeking
+        an opportunity to contribute and grow as a developer.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <table class="skills-table">
+        <tr>
+          <th>Front-End &amp; UI</th>
+          <td>HTML, CSS, JavaScript, Bootstrap, Responsive Web Design, React, TypeScript, Tailwind CSS</td>
+        </tr>
+        <tr>
+          <th>Programming &amp; Data</th>
+          <td>Java, SQL, Microsoft Excel</td>
+        </tr>
+        <tr>
+          <th>Developer Tools</th>
+          <td>Visual Studio Code</td>
+        </tr>
+        <tr>
+          <th>Professional Skills</th>
+          <td>Problem Solving, Teamwork &amp; Collaboration, Verbal &amp; Written Communication, Time Management, Task Prioritization</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">TuneTrove Music – E-Commerce Website</span>
+          <span class="item-meta">React, TypeScript, Tailwind CSS, Cookie Cart</span>
+        </div>
+        <ul>
+          <li>Built an independent musical instrument and studio gear e-commerce showcase with a clean, responsive storefront layout.</li>
+          <li>Implemented a navigation bar, search bar, flagship hero banner, instrument category grid, and interactive Featured Studio Carousel.</li>
+          <li>Added persistent browser cookie cart functionality and musician-focused trust sections.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">Digital Portfolio Website</span>
+          <span class="item-meta">HTML, CSS, JavaScript, React</span>
+        </div>
+        <ul>
+          <li>Built a responsive personal portfolio website to showcase education, technical skills, projects, hobbies, and contact details.</li>
+          <li>Implemented a clean editorial layout with interactive filtering, screenshot preview modal, and cross-device compatibility.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">E-Commerce Website – Home Page</span>
+          <span class="item-meta">HTML, CSS, JavaScript, Bootstrap</span>
+        </div>
+        <ul>
+          <li>Designed a user-friendly e-commerce home page featuring a navigation bar, search bar, banner section, product categories, and product display grid.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">Bachelor of Computer Science</span>
+          <span class="item-meta">2024 – 2027 &bull; CGPA: 86.3</span>
+        </div>
+        <div class="item-sub">Prince Shri Venkateshwara Arts &amp; Science College</div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">Senior Secondary Education (12th Grade)</span>
+          <span class="item-meta">2021 – 2024 &bull; Score: 68%</span>
+        </div>
+        <div class="item-sub">Ramaniyam Sankara School</div>
+      </div>
+
+      <div class="item">
+        <div class="item-top">
+          <span class="item-title">Higher Secondary Education (10th Grade)</span>
+          <span class="item-meta">2021 &bull; Score: 60%</span>
+        </div>
+        <div class="item-sub">May Field School</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Achievements</h2>
+      <ul>
+        <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations</li>
+        <li>Fundamental of Web Development — Naan Mudhalvan</li>
+        <li>Overview of English Language Communication — Naan Mudhalvan</li>
+        <li>Programming in Java — Online Certification Course</li>
+        <li>Idea Showcase — Certificate of Participation</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hobbies &amp; Interests</h2>
+      <ul>
+        <li>UI Sketching &amp; Web Design, Building Mini Web Applications, Exploring Emerging Tech &amp; Cloud AI, Reading &amp; Communication</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Declaration</h2>
+      <p>I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</p>
+      <p class="signature">Mugilitha K</p>
+    </section>
+  </main>
+</body>
+</html>
